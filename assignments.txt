@@ -3,5 +3,18 @@ task1: there are different methods of GitHub authentication
 example: https,ssh
 explore those options and try to use those options
 
-task2: create a dummy private repo and try to use the GitHub cheat commands and practise
+task2: create a dummy private repo and try to use the GitHub cheat commands
+and practise
 
+20 dec:
+1.create a private repo on github for terraform code
+2. create a terraform code for below resources
+
+prequisites:
+
+manuall storage account to store the state files
+
+try to use for each loop and maintain seperate state files for each environment
+a. 2 EC2 instance linux (jenkins, ansible)
+b. ecr (docker)
+c. eks cluster (kubernetes)

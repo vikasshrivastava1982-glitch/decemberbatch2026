@@ -1,0 +1,17 @@
+terraform init
+terraform plan
+terraform apply
+
+terraform init -reconfigure
+terraform plan -var-file="dev.tfvars"
+terraform apply -var-file="dev.tfvars"
+
+terraform init -reconfigure
+terraform plan -var-file="prod.tfvars"
+terraform apply -var-file="prod.tfvars"
+
+
+terraform init -reconfigure -backend-config="dev.conf"
+terraform plan -var-file="dev.tfvars"
+terraform apply -var-file="dev.tfvars"
+terraform destroy -var-file="dev.tfvars"
